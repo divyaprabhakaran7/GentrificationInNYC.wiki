@@ -1,0 +1,2 @@
+How Gentrification is Sweeping Across New York City Boroughs
+[https://medium.com/@divyaprabhakaran6/how-gentrification-is-sweeping-across-new-york-city-boroughs-485e37f87a4c?source=friends_link&sk=f8f737bbe707776bbb91c82098c8cb33](https://medium.com/@divyaprabhakaran6/how-gentrification-is-sweeping-across-new-york-city-boroughs-485e37f87a4c?source=friends_link&sk=f8f737bbe707776bbb91c82098c8cb33)
